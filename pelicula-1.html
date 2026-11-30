@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cinema BA - Película 1</title>
+
+  <!-- Google Fonts: Bebas Neue (Títulos) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+
+  <!-- Google Fonts: Quicksand (Cuerpos de texto) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Hoja de estilos personalizada -->
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- ENCABEZADO Y MENÚ -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-nav-custom">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">CINEMA BA</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuNavegacion">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle active" href="#" id="carteleraDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Cartelera</a>
+              <ul class="dropdown-menu" aria-labelledby="carteleraDropdown">
+                <li><a class="dropdown-item active" href="pelicula-1.html">Película 1</a></li>
+                <li><a class="dropdown-item" href="pelicula-2.html">Película 2</a></li>
+                <li><a class="dropdown-item" href="pelicula-3.html">Película 3</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="cartelera.html">Ver toda la cartelera</a></li>
+              </ul>
+            </li>
+        
+            <li class="nav-item"><a class="nav-link" href="estrenos.html">Estrenos</a></li>
+            <li class="nav-item"><a class="nav-link" href="promociones.html">Promociones</a></li>
+            <li class="nav-item"><a class="nav-link" href="galeria.html">Galería</a></li>
+            <li class="nav-item"><a class="nav-link" href="juego.html">Juego</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main>
+    
+<!-- Sección Hero (Fondo Sólido alineado a la izquierda) -->
+    <section class="bg-hero-solid text-white py-5 d-flex align-items-center">
+      <div class="container text-start">
+        <div class="row">
+          <!-- Columna amplia para el título -->
+          <div class="col-lg-8">
+            <h1 class="display-3">TÍTULO DE LA PELÍCULA 1</h1>
+            <p class="lead mt-2">Una frase destacada o eslogan de la película</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de Detalles de la Película -->
+    <div class="container py-5">
+      <div class="row g-5 align-items-center">
+        
+        <!-- Columna Izquierda: Póster de la película -->
+        <div class="col-12 col-lg-4 text-center text-lg-start">
+          <!-- img-fluid permite que la imagen sea responsive. shadow-sm añade una sombra suave -->
+          <img src="https://via.placeholder.com/600x850" alt="Póster de la Película 1" class="img-fluid rounded shadow-sm">
+        </div>
+
+        <!-- Columna Derecha: Información y CTA -->
+        <div class="col-12 col-lg-8">
+          <h2 class="mb-3">SINOPSIS</h2>
+          
+          <div class="mb-4">
+            <!-- Badges (etiquetas) de Bootstrap para el género y la calificación -->
+            <span class="badge bg-secondary me-2 fs-6">Acción / Ciencia Ficción</span>
+            <span class="badge bg-dark fs-6">+13 Años</span>
+          </div>
+
+          <p class="fs-5 mb-4 text-white">Aquí va el cuerpo de texto principal con la sinopsis detallada de la película. Narra la introducción a la historia, presenta a los personajes principales y el conflicto central que deberán resolver, sin hacer spoilers. Este texto utilizará la fuente Quicksand para una lectura cómoda.</p>
+          
+          <div class="mb-5">
+            <h3 class="h4 mb-2">CALIFICACIÓN DE LA CRÍTICA:</h3>
+            <span class="fs-3" style="color: #B9E4E8;">★★★★☆</span>
+          </div>
+
+          <!-- Botón CTA (Call to Action) -->
+          <div>
+            <a href="#" class="btn px-5 py-3 rounded-pill custom-btn fs-5">COMPRAR ENTRADAS</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-nav-custom text-white text-center py-4 mt-5">
+    <div class="container">
+      <p class="mb-2">Cinema BA - Trabajo Final de Natalia Morello</p>
+      <div class="d-flex justify-content-center gap-3">
+        <a href="contacto.html" class="text-white text-decoration-none">Contacto</a>
+        <a href="alumno.html" class="text-white text-decoration-none">Datos del Alumno</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

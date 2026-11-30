@@ -1,106 +1,235 @@
-/* Reseteo general */
+/* ==========================================================================
+   1. RESETEO GENERAL Y ESTILOS BASE (DISEÑO MOBILE FIRST - CELULARES)
+   Todo el código escrito fuera de las @media queries se aplica por defecto
+   a los dispositivos más pequeños (teléfonos móviles).
+   ========================================================================== */
+
+/* Selector universal para controlar el cálculo de cajas (Box Model) */
 * {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
 
-/* --- ESTILOS BASE --- */
 body {
     background-color: #071B2B; /* Fondo azul oscuro principal */
-    color: #EEEEEE; /* Texto claro para contrastar con el fondo oscuro */
+    color: #EEEEEE;            /* Texto claro heredado por todos los elementos */
     font-family: 'Quicksand', sans-serif;
 }
 
-/* Aplicación de la tipografía para todos los niveles de títulos */
+/* Aplicación de la tipografía de títulos a encabezados y logo */
 h1, h2, h3, h4, h5, h6, .navbar-brand {
-    font-family: 'Bowlby One', sans-serif;
-    color: #EEEEEE; /* Títulos en color claro */
+    font-family: 'Bebas Neue', sans-serif;
+    color: #EEEEEE;
 }
 
-/* Colores personalizados del Navbar y Footer */
+/* Barra de navegación y pie de página */
 .bg-nav-custom {
-    /* Mantenemos el mismo color del body para una integración fluida, 
-       o podrías usar un borde sutil para separarlo */
     background-color: #071B2B !important;
     border-bottom: 1px solid #167D8D; 
 }
 
-/* --- DISEÑO COMPLEJO: GRADIENTES E IMÁGENES --- */
-
-/* Sección Destacada (Hero) */
-.bg-hero-image {
-    /* La propiedad background-image permite apilar capas separadas por comas.
-       1ra capa: linear-gradient (de azul oscuro semi-transparente a otro azul oscuro).
-       2da capa: url (la foto real).[cite: 16] */
-    background-image: linear-gradient(rgba(7, 27, 43, 0.7), rgba(7, 27, 43, 0.9)), url('https://via.placeholder.com/1920x1080');
-    background-size: cover; /* Escala la imagen para cubrir todo el espacio */
-    background-position: center; /* Centra la imagen */
-    min-height: 60vh; /* Altura mínima del 60% de la pantalla */
+/* Tamaño compacto del logo en celulares para convivir con el menú hamburguesa */
+.navbar-brand {
+    font-size: 1.3rem;
 }
 
-/* --- TARJETAS DE NAVEGACIÓN (2x2) --- */
 
-.nav-card {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 250px;
-    border-radius: 12px;
-    text-decoration: none; /* Elimina el subrayado del enlace */
-    overflow: hidden;
-    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Preparación para la animación */
-}
-
-/* Efecto hover: la tarjeta se agranda ligeramente y brilla */
-.nav-card:hover {
-    transform: scale(1.02);
-    box-shadow: 0 10px 20px rgba(22, 125, 141, 0.5); /* Sombra color Cerceta */
-}
-
-.nav-card h3 {
-    color: #EEEEEE;
-    text-shadow: 2px 2px 4px rgba(0,0,0,0.8); /* Sombra en el texto para máxima legibilidad */
-    z-index: 2; /* Asegura que el texto esté por encima de la imagen */
-}
-
-/* Imágenes de fondo individuales para cada tarjeta con gradiente hacia tu color Cerceta (#167D8D) */
-.card-galeria {
-    background-image: linear-gradient(to top, rgba(22, 125, 141, 0.8), rgba(7, 27, 43, 0.5)), url('https://via.placeholder.com/800x600');
-    background-size: cover;
+/* ==========================================================================
+   2. SECCIÓN HERO (VISTA CELULAR)
+   ========================================================================== */
+.bg-hero-custom {
+    background-color: #167D8D;
+    background-image: linear-gradient(rgba(7, 27, 43, 0.70), rgba(7, 27, 43, 0.85)), url('https://placehold.co/1920x800/167D8D/EEEEEE?text=Imagen+Hero+Cinema+BA');
+    background-repeat: no-repeat;
     background-position: center;
-}
-
-.card-complejos {
-    background-image: linear-gradient(to top, rgba(22, 125, 141, 0.8), rgba(7, 27, 43, 0.5)), url('https://via.placeholder.com/800x600');
     background-size: cover;
-    background-position: center;
+
+    /* Altura reducida para que en celulares permita ver el inicio del contenido inferior */
+    min-height: 45vh;
 }
 
-.card-promos {
-    background-image: linear-gradient(to top, rgba(22, 125, 141, 0.8), rgba(7, 27, 43, 0.5)), url('https://via.placeholder.com/800x600');
-    background-size: cover;
-    background-position: center;
+/* Título principal ajustado al ancho de pantallas móviles */
+.bg-hero-custom h1 {
+    font-size: 2.2rem;
 }
 
-.card-juegos {
-    background-image: linear-gradient(to top, rgba(22, 125, 141, 0.8), rgba(7, 27, 43, 0.5)), url('https://via.placeholder.com/800x600');
-    background-size: cover;
-    background-position: center;
+
+/* ==========================================================================
+   3. TARJETAS DE CARTELERA Y BOTONES
+   ========================================================================== */
+.custom-card {
+    background-color: #B9E4E8; /* Celeste claro de la paleta */
+    border: none;
 }
 
-/* --- BOTONES --- */
+.custom-card h3,
+.custom-card p {
+    color: #071B2B; /* Contraste oscuro dentro de tarjetas claras */
+}
+
 .custom-btn {
     background-color: #167D8D;
     color: #EEEEEE;
     border: none;
-    font-family: 'Bowlby One', sans-serif;
+    font-family: 'Bebas Neue', sans-serif;
     padding: 10px 25px;
     border-radius: 5px;
     transition: background-color 0.3s ease;
 }
 
 .custom-btn:hover {
-    background-color: #B9E4E8; /* Celeste claro al pasar el mouse */
+    background-color: #071B2B;
+    color: #EEEEEE;
+}
+
+.custom-btn-text {
+    font-family: 'Bebas Neue', sans-serif;
     color: #071B2B;
+}
+
+
+/* ==========================================================================
+   4. TARJETAS DE ACCESOS RÁPIDOS (VISTA CELULAR)
+   ========================================================================== */
+.nav-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 160px; /* Altura cómoda para tarjetas apiladas en celular */
+    border-radius: 12px;
+    text-decoration: none;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.nav-card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 10px 20px rgba(22, 125, 141, 0.5);
+}
+
+.nav-card h3 {
+    color: #EEEEEE;
+    font-size: 1.4rem; /* Texto proporcionado para pantallas angostas */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+    z-index: 2;
+}
+
+/* Imágenes de fondo individuales con degradado superpuesto */
+.card-1 {
+    background-image: linear-gradient(to top, rgba(22, 125, 141, 0.8), rgba(7, 27, 43, 0.5)), url('https://placehold.co/800x600/071B2B/EEEEEE?text=Foto+Galeria');
+    background-size: cover;
+    background-position: center;
+}
+
+/* ==========================================================================
+   5. ESTILOS DE LA GALERÍA Y VISOR MODAL (VISTA CELULAR)
+   ========================================================================== */
+.foto-galeria {
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.foto-galeria:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 20px rgba(22, 125, 141, 0.4);
+}
+
+.modal-personalizado {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(7, 27, 43, 0.92);
+    z-index: 1050;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.modal-personalizado.activo {
+    display: flex;
+}
+
+.contenido-modal {
+    max-width: 800px;
+    width: 90%;
+}
+
+.contenido-modal img {
+    max-height: 70vh;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+}
+
+/* Botón de cierre adaptado a esquinas de teléfonos móviles */
+.btn-cerrar-modal {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background: none;
+    border: none;
+    color: #EEEEEE;
+    font-size: 2rem;
+    cursor: pointer;
+    line-height: 1;
+    transition: color 0.2s ease;
+}
+
+.btn-cerrar-modal:hover {
+    color: #B9E4E8;
+}
+
+
+/* ==========================================================================
+   SECCIÓN HERO CON FONDO SÓLIDO (Para páginas de películas individuales)
+   ========================================================================== */
+.bg-hero-solid {
+    background-color: #167D8D; /* Color sólido cerceta de tu paleta */
+    min-height: 35vh; /* Altura ligeramente menor para dar rápido protagonismo al póster */
+}
+
+@media (min-width: 992px) {
+    .bg-hero-solid {
+        min-height: 45vh; /* Altura adaptada para pantallas de notebook */
+    }
+}
+
+/* ==========================================================================
+   6. MEDIA QUERIES - BREAKPOINT PARA NOTEBOOKS (A partir de 992px)
+   Se escriben siempre al final para que sobrescriban las reglas de celular
+   cuando la pantalla supera el ancho mínimo establecido.
+   ========================================================================== */
+@media (min-width: 992px) {
+
+    /* Ampliación del logo en la barra de navegación */
+    .navbar-brand {
+        font-size: 1.75rem;
+    }
+
+    /* Expansión de la sección Hero para pantallas panorámicas de notebook */
+    .bg-hero-custom {
+        min-height: 60vh;
+    }
+
+    .bg-hero-custom h1 {
+        font-size: 3.5rem;
+    }
+
+    /* Expansión de las tarjetas de accesos rápidos (grilla 2x2) */
+    .nav-card {
+        min-height: 250px;
+    }
+
+    .nav-card h3 {
+        font-size: 2rem;
+    }
+
+    /* Ajuste del botón de cierre en el visor modal para pantallas grandes */
+    .btn-cerrar-modal {
+        top: 20px;
+        right: 30px;
+        font-size: 2.5rem;
+    }
 }
