@@ -31,37 +31,33 @@
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion">
           <span class="navbar-toggler-icon"></span>
         </button>
-          <!-- menú de navegación -->
 
+        <!-- Menú de navegación unificado -->
         <div class="collapse navbar-collapse" id="menuNavegacion">
           <ul class="navbar-nav ms-auto">
-            <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
             
-            <!-- ítem de cartelera convertido en menú desplegable -->
+            <!-- Ítem de Cartelera convertido en menú desplegable -->
             <li class="nav-item dropdown">
-                  <!-- El enlace principal ahora actúa como botón para desplegar el menú -->
               <a class="nav-link dropdown-toggle" href="#" id="carteleraDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Cartelera</a>
-                            <!-- Lista interna que contiene las opciones de películas -->
-                <ul class="dropdown-menu" aria-labelledby="carteleraDropdown">
-            <li><a class="dropdown-item" href="pelicula-1.html">Película 1</a></li>
-           <li><a class="dropdown-item" href="pelicula-2.html">Película 2</a></li>
-         <li><a class="dropdown-item" href="pelicula-3.html">Película 3</a></li>
-                       <!-- Línea divisoria visual -->
-         <li><hr class="dropdown-divider"></li>
-                     <!-- Enlace general para no perder el acceso a la sección completa -->
-          <li><a class="dropdown-item" href="cartelera.html">Ver toda la cartelera</a></li>
-        </ul></li>
+              <ul class="dropdown-menu" aria-labelledby="carteleraDropdown">
+                <li><a class="dropdown-item" href="pelicula-1.html">Película 1</a></li>
+                <li><a class="dropdown-item" href="pelicula-2.html">Película 2</a></li>
+                <li><a class="dropdown-item" href="pelicula-3.html">Película 3</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="cartelera.html">Ver toda la cartelera</a></li>
+              </ul>
+            </li>
         
             <li class="nav-item"><a class="nav-link" href="estrenos.html">Estrenos</a></li>
-            <li class="nav-item"><a class="nav-link" href="promociones.html">Promociones</a></li>
-            <li class="nav-item"><a class="nav-link" href="galeria.html">Galería</a></li>
+            <li class="nav-item"><a class="nav-link active" href="galeria.html">Galería</a></li>
             <li class="nav-item"><a class="nav-link" href="juego.html">Juego</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
           </ul>
         </div>
       </div>
     </nav>
   </header>
-
 
   <!-- CONTENIDO PRINCIPAL -->
   <main>
@@ -71,7 +67,6 @@
     <section class="bg-hero-custom text-white text-center text-lg-end py-5 d-flex align-items-center">
       <div class="container">
         <div class="row">
-          <!-- Envolvemos título y subtítulo juntos en col-lg-6 ms-auto -->
           <div class="col-lg-6 ms-auto">
             <h1 class="display-4">Nuestras salas y estrenos</h1>
             <p class="lead mt-3">Descubrí más sobre CINEMA BA</p>
@@ -80,10 +75,8 @@
       </div>
     </section>
 
-    <!-- Contenedor obligatorio de Bootstrap para envolver la fila (.row) de la galería -->
+    <!-- Grilla de la galería (Mínimo 6 elementos requeridos) -->
     <div class="container py-5">
-      
-      <!-- Grilla de la galería (Mínimo 6 elementos requeridos) -->
       <section class="row g-4" id="contenedor-galeria">
         <div class="col-sm-6 col-md-4">
           <div class="card bg-transparent border-0">
@@ -116,7 +109,6 @@
           </div>
         </div>
       </section>
-
     </div>
 
     <!-- Modal / Visor de imagen (Oculto por defecto mediante CSS) -->
@@ -141,7 +133,7 @@
     </div>
   </footer>
 
-  <!-- Scripts -->
+  <!-- Bootstrap JS -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <!-- Script de funcionalidad exclusiva de la galería -->
   <script src="js/galeria.js"></script>

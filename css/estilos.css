@@ -1,10 +1,9 @@
 /* ==========================================================================
    1. RESETEO GENERAL Y ESTILOS BASE (DISEÑO MOBILE FIRST - CELULARES)
-   Todo el código escrito fuera de las @media queries se aplica por defecto
+   Todo el código escrito fuera de la @media query se aplica por defecto
    a los dispositivos más pequeños (teléfonos móviles).
    ========================================================================== */
 
-/* Selector universal para controlar el cálculo de cajas (Box Model) */
 * {
     box-sizing: border-box;
     margin: 0;
@@ -13,11 +12,11 @@
 
 body {
     background-color: #071B2B; /* Fondo azul oscuro principal */
-    color: #EEEEEE;            /* Texto claro heredado por todos los elementos */
+    color: #EEEEEE;            /* Texto claro heredado por defecto */
     font-family: 'Quicksand', sans-serif;
 }
 
-/* Aplicación de la tipografía de títulos a encabezados y logo */
+/* Tipografía de títulos aplicada a encabezados y logo */
 h1, h2, h3, h4, h5, h6, .navbar-brand {
     font-family: 'Bebas Neue', sans-serif;
     color: #EEEEEE;
@@ -26,38 +25,44 @@ h1, h2, h3, h4, h5, h6, .navbar-brand {
 /* Barra de navegación y pie de página */
 .bg-nav-custom {
     background-color: #071B2B !important;
-    border-bottom: 1px solid #167D8D; 
+    border-bottom: 1px solid #167D8D;
 }
 
-/* Tamaño compacto del logo en celulares para convivir con el menú hamburguesa */
+/* Tamaño compacto del logo en celulares */
 .navbar-brand {
     font-size: 1.3rem;
 }
 
 
 /* ==========================================================================
-   2. SECCIÓN HERO (VISTA CELULAR)
+   2. SECCIONES HERO (VISTA CELULAR)
    ========================================================================== */
+
+/* Hero con imagen de fondo y degradado (Inicio, Cartelera, Galería, Juego) */
 .bg-hero-custom {
     background-color: #167D8D;
     background-image: linear-gradient(rgba(7, 27, 43, 0.70), rgba(7, 27, 43, 0.85)), url('https://placehold.co/1920x800/167D8D/EEEEEE?text=Imagen+Hero+Cinema+BA');
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
-
-    /* Altura reducida para que en celulares permita ver el inicio del contenido inferior */
     min-height: 45vh;
 }
 
-/* Título principal ajustado al ancho de pantallas móviles */
 .bg-hero-custom h1 {
     font-size: 2.2rem;
+}
+
+/* Hero con fondo sólido (Páginas de detalle de películas) */
+.bg-hero-solid {
+    background-color: #167D8D;
+    min-height: 35vh;
 }
 
 
 /* ==========================================================================
    3. TARJETAS DE CARTELERA Y BOTONES
    ========================================================================== */
+
 .custom-card {
     background-color: #B9E4E8; /* Celeste claro de la paleta */
     border: none;
@@ -92,11 +97,12 @@ h1, h2, h3, h4, h5, h6, .navbar-brand {
 /* ==========================================================================
    4. TARJETAS DE ACCESOS RÁPIDOS (VISTA CELULAR)
    ========================================================================== */
+
 .nav-card {
     display: flex;
     align-items: center;
     justify-content: center;
-    min-height: 160px; /* Altura cómoda para tarjetas apiladas en celular */
+    min-height: 160px;
     border-radius: 12px;
     text-decoration: none;
     overflow: hidden;
@@ -110,21 +116,23 @@ h1, h2, h3, h4, h5, h6, .navbar-brand {
 
 .nav-card h3 {
     color: #EEEEEE;
-    font-size: 1.4rem; /* Texto proporcionado para pantallas angostas */
+    font-size: 1.4rem;
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
     z-index: 2;
 }
 
-/* Imágenes de fondo individuales con degradado superpuesto */
+/* Imagen de fondo con degradado superpuesto */
 .card-1 {
     background-image: linear-gradient(to top, rgba(22, 125, 141, 0.8), rgba(7, 27, 43, 0.5)), url('https://placehold.co/800x600/071B2B/EEEEEE?text=Foto+Galeria');
     background-size: cover;
     background-position: center;
 }
 
+
 /* ==========================================================================
    5. ESTILOS DE LA GALERÍA Y VISOR MODAL (VISTA CELULAR)
    ========================================================================== */
+
 .foto-galeria {
     cursor: pointer;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
@@ -163,7 +171,6 @@ h1, h2, h3, h4, h5, h6, .navbar-brand {
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
 }
 
-/* Botón de cierre adaptado a esquinas de teléfonos móviles */
 .btn-cerrar-modal {
     position: absolute;
     top: 10px;
@@ -183,32 +190,79 @@ h1, h2, h3, h4, h5, h6, .navbar-brand {
 
 
 /* ==========================================================================
-   SECCIÓN HERO CON FONDO SÓLIDO (Para páginas de películas individuales)
+   6. UTILIDADES DE CARTELERA, PELÍCULAS Y TEXTOS (Reemplazo de CSS inline)
    ========================================================================== */
-.bg-hero-solid {
-    background-color: #167D8D; /* Color sólido cerceta de tu paleta */
-    min-height: 35vh; /* Altura ligeramente menor para dar rápido protagonismo al póster */
+
+.titulo-oscuro,
+.texto-oscuro {
+    color: #071B2B;
 }
 
-@media (min-width: 992px) {
-    .bg-hero-solid {
-        min-height: 45vh; /* Altura adaptada para pantallas de notebook */
-    }
+/* Pósteres dentro de las tarjetas horizontales de cartelera.html */
+.img-cartelera-card {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
+
+/* Estrellas de calificación sobre fondo oscuro en pelicula-1.html */
+.estrellas-claras {
+    color: #B9E4E8;
+}
+
 
 /* ==========================================================================
-   6. MEDIA QUERIES - BREAKPOINT PARA NOTEBOOKS (A partir de 992px)
-   Se escriben siempre al final para que sobrescriban las reglas de celular
-   cuando la pantalla supera el ancho mínimo establecido.
+   7. ESTILOS DEL JUEGO (QUIZ CINEMA BA)
    ========================================================================== */
+
+.img-quiz {
+    width: 100%;
+    max-height: 280px;
+    object-fit: cover;
+}
+
+/* Botones de opciones generados dinámicamente por JavaScript */
+.btn-opcion {
+    background-color: #EEEEEE;
+    color: #071B2B;
+    border: 2px solid #167D8D;
+    font-family: 'Quicksand', sans-serif;
+    font-weight: 700;
+    padding: 12px 20px;
+    border-radius: 50px;
+    transition: all 0.2s ease;
+}
+
+.btn-opcion:hover:not(:disabled) {
+    background-color: #167D8D;
+    color: #EEEEEE;
+}
+
+/* Feedback visual al responder */
+.opcion-correcta {
+    background-color: #198754 !important;
+    color: #FFFFFF !important;
+    border-color: #198754 !important;
+}
+
+.opcion-incorrecta {
+    background-color: #DC3545 !important;
+    color: #FFFFFF !important;
+    border-color: #DC3545 !important;
+}
+
+
+/* ==========================================================================
+   8. MEDIA QUERIES - BREAKPOINT PARA NOTEBOOKS (A partir de 992px)
+   Unificado en un solo bloque al final para sobrescribir las reglas móviles.
+   ========================================================================== */
+
 @media (min-width: 992px) {
 
-    /* Ampliación del logo en la barra de navegación */
     .navbar-brand {
         font-size: 1.75rem;
     }
 
-    /* Expansión de la sección Hero para pantallas panorámicas de notebook */
     .bg-hero-custom {
         min-height: 60vh;
     }
@@ -217,7 +271,10 @@ h1, h2, h3, h4, h5, h6, .navbar-brand {
         font-size: 3.5rem;
     }
 
-    /* Expansión de las tarjetas de accesos rápidos (grilla 2x2) */
+    .bg-hero-solid {
+        min-height: 45vh;
+    }
+
     .nav-card {
         min-height: 250px;
     }
@@ -226,7 +283,6 @@ h1, h2, h3, h4, h5, h6, .navbar-brand {
         font-size: 2rem;
     }
 
-    /* Ajuste del botón de cierre en el visor modal para pantallas grandes */
     .btn-cerrar-modal {
         top: 20px;
         right: 30px;

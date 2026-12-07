@@ -32,10 +32,12 @@
           <span class="navbar-toggler-icon"></span>
         </button>
 
+        <!-- Menú de navegación unificado -->
         <div class="collapse navbar-collapse" id="menuNavegacion">
           <ul class="navbar-nav ms-auto">
             <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
             
+            <!-- Menú desplegable activo en esta página -->
             <li class="nav-item dropdown">
               <a class="nav-link dropdown-toggle active" href="#" id="carteleraDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Cartelera</a>
               <ul class="dropdown-menu" aria-labelledby="carteleraDropdown">
@@ -48,9 +50,9 @@
             </li>
         
             <li class="nav-item"><a class="nav-link" href="estrenos.html">Estrenos</a></li>
-            <li class="nav-item"><a class="nav-link" href="promociones.html">Promociones</a></li>
             <li class="nav-item"><a class="nav-link" href="galeria.html">Galería</a></li>
             <li class="nav-item"><a class="nav-link" href="juego.html">Juego</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
           </ul>
         </div>
       </div>
@@ -59,12 +61,11 @@
 
   <!-- CONTENIDO PRINCIPAL -->
   <main>
-    
-<!-- Sección Hero (Fondo Sólido alineado a la izquierda) -->
+
+    <!-- Sección Hero (Fondo Sólido alineado a la izquierda) -->
     <section class="bg-hero-solid text-white py-5 d-flex align-items-center">
       <div class="container text-start">
         <div class="row">
-          <!-- Columna amplia para el título -->
           <div class="col-lg-8">
             <h1 class="display-3">TÍTULO DE LA PELÍCULA 1</h1>
             <p class="lead mt-2">Una frase destacada o eslogan de la película</p>
@@ -77,18 +78,16 @@
     <div class="container py-5">
       <div class="row g-5 align-items-center">
         
-        <!-- Columna Izquierda: Póster de la película -->
+        <!-- Columna Izquierda (desktop) / Arriba (mobile): Póster -->
         <div class="col-12 col-lg-4 text-center text-lg-start">
-          <!-- img-fluid permite que la imagen sea responsive. shadow-sm añade una sombra suave -->
           <img src="https://via.placeholder.com/600x850" alt="Póster de la Película 1" class="img-fluid rounded shadow-sm">
         </div>
 
-        <!-- Columna Derecha: Información y CTA -->
+        <!-- Columna Derecha (desktop) / Abajo (mobile): Información y CTA -->
         <div class="col-12 col-lg-8">
           <h2 class="mb-3">SINOPSIS</h2>
           
           <div class="mb-4">
-            <!-- Badges (etiquetas) de Bootstrap para el género y la calificación -->
             <span class="badge bg-secondary me-2 fs-6">Acción / Ciencia Ficción</span>
             <span class="badge bg-dark fs-6">+13 Años</span>
           </div>
@@ -97,12 +96,13 @@
           
           <div class="mb-5">
             <h3 class="h4 mb-2">CALIFICACIÓN DE LA CRÍTICA:</h3>
-            <span class="fs-3" style="color: #B9E4E8;">★★★★☆</span>
+            <!-- Se reemplaza style="color: #B9E4E8;" por la clase estrellas-claras -->
+            <span class="fs-3 estrellas-claras">★★★★☆</span>
           </div>
 
           <!-- Botón CTA (Call to Action) -->
           <div>
-            <a href="#" class="btn px-5 py-3 rounded-pill custom-btn fs-5">COMPRAR ENTRADAS</a>
+            <a href="contacto.html" class="btn px-5 py-3 rounded-pill custom-btn fs-5">COMPRAR ENTRADAS</a>
           </div>
         </div>
 
@@ -122,6 +122,7 @@
     </div>
   </footer>
 
+  <!-- Bootstrap JS -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

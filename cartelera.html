@@ -32,6 +32,7 @@
           <span class="navbar-toggler-icon"></span>
         </button>
 
+        <!-- Menú de navegación unificado -->
         <div class="collapse navbar-collapse" id="menuNavegacion">
           <ul class="navbar-nav ms-auto">
             <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
@@ -49,9 +50,9 @@
             </li>
         
             <li class="nav-item"><a class="nav-link" href="estrenos.html">Estrenos</a></li>
-            <li class="nav-item"><a class="nav-link" href="promociones.html">Promociones</a></li>
             <li class="nav-item"><a class="nav-link" href="galeria.html">Galería</a></li>
             <li class="nav-item"><a class="nav-link" href="juego.html">Juego</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
           </ul>
         </div>
       </div>
@@ -61,8 +62,7 @@
   <!-- CONTENIDO PRINCIPAL -->
   <main>
 
-    <!-- Sección Destacada (Hero) 
-         Basado en el diseño interno (alineado a la derecha en desktop) -->
+    <!-- Sección Destacada (Hero interno alineado a la derecha en desktop) -->
     <section class="bg-hero-custom text-white text-center text-lg-end py-5 d-flex align-items-center">
       <div class="container">
         <div class="row">
@@ -74,85 +74,78 @@
       </div>
     </section>
 
-    <!-- Lista de Películas (Tarjetas Horizontales/Verticales) -->
+    <!-- Lista de Películas (Tarjetas Horizontales en desktop / Verticales en mobile) -->
     <div class="container py-5">
-      
-      <!-- Fila principal que contiene las tarjetas -->
       <div class="row justify-content-center">
-        <!-- Establecemos un ancho máximo (col-lg-10) para que las tarjetas no queden demasiado estiradas en monitores grandes -->
         <div class="col-12 col-lg-10">
 
           <!-- TARJETA PELÍCULA 1 -->
           <div class="card custom-card mb-4 shadow-sm border-0">
-            <!-- row g-0 elimina el espacio entre columnas para un borde limpio -->
             <div class="row g-0">
-              <!-- Imagen: Arriba en móvil (col-12), Izquierda en escritorio (col-lg-4) -->
               <div class="col-12 col-lg-4">
-                <img src="https://via.placeholder.com/400x550" class="img-fluid rounded-start-lg rounded-top" alt="Póster Película 1" style="width: 100%; object-fit: cover; height: 100%;">
+                <img src="https://via.placeholder.com/400x550" class="img-fluid rounded-start-lg rounded-top img-cartelera-card" alt="Póster Película 1">
               </div>
-              <!-- Texto: Abajo en móvil (col-12), Derecha en escritorio (col-lg-8) -->
               <div class="col-12 col-lg-8 d-flex flex-column justify-content-center">
                 <div class="card-body p-4 p-lg-5">
-                  <h2 class="card-title h1 mb-1">PELÍCULA 1</h2>
+                  <h2 class="card-title h1 mb-1 titulo-oscuro">PELÍCULA 1</h2>
                   <p class="text-muted mb-3 fw-bold">Acción / Ciencia Ficción</p>
                   <p class="card-text mb-4">Breve descripción de la película 1. Aquí irá la sinopsis o un texto atrapante para el espectador.</p>
                   
                   <div class="d-flex justify-content-between align-items-center mt-auto">
-                    <!-- Puntuación por estrellas (usando caracteres simples, luego podemos cambiarlos por íconos SVG) -->
-                    <span class="fs-4" style="color: #071B2B;">★★★☆☆</span>
+                    <span class="fs-4 texto-oscuro">★★★☆☆</span>
                     <a href="pelicula-1.html" class="btn rounded-pill custom-btn">Ver Detalles</a>
                   </div>
                 </div>
               </div>
             </div>
           </div>
-          <!-- Fin Tarjeta 1 -->
 
           <!-- TARJETA PELÍCULA 2 -->
           <div class="card custom-card mb-4 shadow-sm border-0">
             <div class="row g-0">
               <div class="col-12 col-lg-4">
-                <img src="https://via.placeholder.com/400x550" class="img-fluid rounded-start-lg rounded-top" alt="Póster Película 2" style="width: 100%; object-fit: cover; height: 100%;">
+                <img src="https://via.placeholder.com/400x550" class="img-fluid rounded-start-lg rounded-top img-cartelera-card" alt="Póster Película 2">
               </div>
               <div class="col-12 col-lg-8 d-flex flex-column justify-content-center">
                 <div class="card-body p-4 p-lg-5">
-                  <h2 class="card-title h1 mb-1">PELÍCULA 2</h2>
+                  <h2 class="card-title h1 mb-1 titulo-oscuro">PELÍCULA 2</h2>
                   <p class="text-muted mb-3 fw-bold">Drama / Romance</p>
                   <p class="card-text mb-4">Breve descripción de la película 2. Aquí irá la sinopsis o un texto atrapante para el espectador.</p>
+                  
                   <div class="d-flex justify-content-between align-items-center mt-auto">
-                    <span class="fs-4" style="color: #071B2B;">★★★★☆</span>
+                    <span class="fs-4 texto-oscuro">★★★★☆</span>
                     <a href="pelicula-2.html" class="btn rounded-pill custom-btn">Ver Detalles</a>
                   </div>
                 </div>
               </div>
             </div>
           </div>
-          <!-- Fin Tarjeta 2 -->
 
           <!-- TARJETA PELÍCULA 3 -->
           <div class="card custom-card mb-4 shadow-sm border-0">
             <div class="row g-0">
               <div class="col-12 col-lg-4">
-                <img src="https://via.placeholder.com/400x550" class="img-fluid rounded-start-lg rounded-top" alt="Póster Película 3" style="width: 100%; object-fit: cover; height: 100%;">
+                <img src="https://via.placeholder.com/400x550" class="img-fluid rounded-start-lg rounded-top img-cartelera-card" alt="Póster Película 3">
               </div>
               <div class="col-12 col-lg-8 d-flex flex-column justify-content-center">
                 <div class="card-body p-4 p-lg-5">
-                  <h2 class="card-title h1 mb-1">PELÍCULA 3</h2>
+                  <h2 class="card-title h1 mb-1 titulo-oscuro">PELÍCULA 3</h2>
                   <p class="text-muted mb-3 fw-bold">Terror / Suspenso</p>
                   <p class="card-text mb-4">Breve descripción de la película 3. Aquí irá la sinopsis o un texto atrapante para el espectador.</p>
+                  
                   <div class="d-flex justify-content-between align-items-center mt-auto">
-                    <span class="fs-4" style="color: #071B2B;">★★★★★</span>
+                    <span class="fs-4 texto-oscuro">★★★★★</span>
                     <a href="pelicula-3.html" class="btn rounded-pill custom-btn">Ver Detalles</a>
                   </div>
                 </div>
               </div>
             </div>
           </div>
-          <!-- Fin Tarjeta 3 -->
 
         </div>
       </div>
     </div>
+
   </main>
 
   <!-- FOOTER -->
@@ -166,6 +159,5 @@
     </div>
   </footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-</body>
-</html>
+  <!-- Bootstrap JS -->
+  <script src="
