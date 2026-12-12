@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cinema BA - Datos del Alumno</title>
+
+  <!-- Google Fonts: Bebas Neue (Títulos) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+
+  <!-- Google Fonts: Quicksand (Cuerpos de texto) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Hoja de estilos personalizada -->
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- ENCABEZADO Y MENÚ -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-nav-custom">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">CINEMA BA</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menú de navegación unificado -->
+        <div class="collapse navbar-collapse" id="menuNavegacion">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="carteleraDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Cartelera</a>
+              <ul class="dropdown-menu" aria-labelledby="carteleraDropdown">
+                <li><a class="dropdown-item" href="pelicula-1.html">Película 1</a></li>
+                <li><a class="dropdown-item" href="pelicula-2.html">Película 2</a></li>
+                <li><a class="dropdown-item" href="pelicula-3.html">Película 3</a></li>
+                <li><a class="dropdown-item" href="pelicula-4.html">Película 4</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="cartelera.html">Ver toda la cartelera</a></li>
+              </ul>
+            </li>
+        
+            <li class="nav-item"><a class="nav-link" href="estrenos.html">Estrenos</a></li>
+            <li class="nav-item"><a class="nav-link" href="galeria.html">Galería</a></li>
+            <li class="nav-item"><a class="nav-link" href="juego.html">Juego</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main>
+
+    <!-- Sección Destacada (Hero interno alineado a la derecha en desktop) -->
+    <section class="bg-hero-custom text-white text-center text-lg-end py-5 d-flex align-items-center">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-6 ms-auto">
+            <h1 class="display-4">DATOS DEL ALUMNO</h1>
+            <p class="lead mt-3">Bienvenidos a mi Proyecto Final de Informática General!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tarjeta de Créditos y Presentación -->
+    <div class="container py-5">
+      <div class="row justify-content-center">
+        <div class="col-12 col-lg-8">
+
+          <section class="card custom-card p-4 p-lg-5 shadow">
+            
+            <!-- Encabezado con avatar/foto y nombre -->
+            <div class="text-center mb-4">
+              <img src="https://placehold.co/150x150/071B2B/EEEEEE?text=NM" class="rounded-circle shadow-sm mb-3" alt="Foto de perfil de Natalia Morello">
+              <h2 class="display-6 mb-1 titulo-oscuro">Natalia Morello</h2>
+              <p class="fw-bold mb-0">Autora y desarrolladora de Cinema BA</p>
+            </div>
+
+            <hr class="my-3">
+
+            <!-- Datos Académicos -->
+            <div class="mb-4">
+              <h3 class="h4 mb-3 titulo-oscuro">INFORMACIÓN ACADÉMICA</h3>
+              <ul class="list-unstyled mb-0 texto-oscuro">
+                <li class="mb-2"><strong>Materia:</strong> Informática General</li>
+                <li class="mb-2"><strong>Año de cursada:</strong> 2025</li>
+                <li class="mb-2"><strong>Universidad:</strong> Universidad Nacional de las Artes (UNA)</li>
+                <!-- Reemplazá el texto de abajo por el nombre exacto de tu carrera -->
+                <li class="mb-2"><strong>Carrera:</strong> Licenciatura en Artes Multimediales</li>
+                <li class="mb-0"><strong>Tecnologías utilizadas:</strong> HTML5, CSS, Bootstrap 5 y JavaScript</li>
+              </ul>
+            </div>
+
+            <hr class="my-3">
+
+            <!-- Sobre el proyecto -->
+            <div class="mb-4">
+              <h3 class="h4 mb-3 titulo-oscuro">SOBRE LA TEMÁTICA</h3>
+              <p class="mb-0">
+                Siempre me gustó el cine, y en mi experiencia visitando los sitios webs de los cines de mi zona, me di cuenta que pueden ser mejorados. Por eso hice <strong>Cinema BA</strong>, un cine donde encontrás la información de películas, tendencias y juegos, un sitio para cinéfilos!
+              </p>
+            </div>
+
+            <!-- Botón de regreso al inicio -->
+            <div class="text-center mt-2">
+              <a href="index.html" class="btn custom-btn rounded-pill px-4">Volver al Inicio</a>
+            </div>
+
+          </section>
+
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-nav-custom text-white text-center py-4 mt-5">
+    <div class="container">
+      <p class="mb-2">Cinema BA - Trabajo Final de Natalia Morello</p>
+      <div class="d-flex justify-content-center gap-3">
+        <a href="contacto.html" class="text-white text-decoration-none">Contacto</a>
+        <a href="alumno.html" class="text-white text-decoration-none">Datos del Alumno</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

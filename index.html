@@ -44,6 +44,7 @@
                 <li><a class="dropdown-item" href="pelicula-1.html">Película 1</a></li>
                 <li><a class="dropdown-item" href="pelicula-2.html">Película 2</a></li>
                 <li><a class="dropdown-item" href="pelicula-3.html">Película 3</a></li>
+                <li><a class="dropdown-item" href="pelicula-4.html">Película 4</a></li>
                 <li><hr class="dropdown-divider"></li>
                 <li><a class="dropdown-item" href="cartelera.html">Ver toda la cartelera</a></li>
               </ul>
@@ -71,47 +72,66 @@
       </div>
     </section>
 
-    <!-- Sección Cartelera (3 tarjetas) -->
+    <!-- Sección Cartelera (4 tarjetas: 2x2 en mobile, 4 en una sola fila en desktop) -->
     <section class="container py-5">
       <h2 class="text-center mb-5">EN CARTELERA</h2>
-      <div class="row g-4">
-        
-        <!-- Tarjeta de Película 1 -->
-        <div class="col-md-4">
-          <div class="card h-100 shadow-sm custom-card">
-            <img src="https://placehold.co/400x600/071B2B/EEEEEE?text=Pelicula+1" class="card-img-top" alt="Póster Película 1">
-            <div class="card-body text-center">
-              <h3 class="card-title h5">PELÍCULA 1</h3>
-              <p class="card-text">Acción / Ciencia Ficción</p>
-              <a href="pelicula-1.html" class="btn px-4 rounded-pill custom-btn">Ver Horarios</a>
+      
+      <!-- Contenedor centrado de 10 columnas en desktop para dar aire a las 4 tarjetas -->
+      <div class="row justify-content-center">
+        <div class="col-12 col-lg-10">
+          
+          <div class="row g-3 g-md-4 justify-content-center">
+            
+            <!-- Tarjeta de Película 1 -->
+            <div class="col-6 col-lg-3">
+              <div class="card h-100 shadow-sm custom-card">
+                <img src="https://placehold.co/400x600/071B2B/EEEEEE?text=Pelicula+1" class="card-img-top" alt="Póster Película 1">
+                <div class="card-body text-center d-flex flex-column p-2 p-md-3">
+                  <h3 class="card-title h5">PELÍCULA 1</h3>
+                  <p class="card-text small">Acción / Ciencia Ficción</p>
+                  <a href="pelicula-1.html" class="btn rounded-pill custom-btn mt-auto">Ver Horarios</a>
+                </div>
+              </div>
             </div>
+
+            <!-- Tarjeta de Película 2 -->
+            <div class="col-6 col-lg-3">
+              <div class="card h-100 shadow-sm custom-card">
+                <img src="https://placehold.co/400x600/167D8D/EEEEEE?text=Pelicula+2" class="card-img-top" alt="Póster Película 2">
+                <div class="card-body text-center d-flex flex-column p-2 p-md-3">
+                  <h3 class="card-title h5">PELÍCULA 2</h3>
+                  <p class="card-text small">Drama / Romance</p>
+                  <a href="pelicula-2.html" class="btn rounded-pill custom-btn mt-auto">Ver Horarios</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tarjeta de Película 3 -->
+            <div class="col-6 col-lg-3">
+              <div class="card h-100 shadow-sm custom-card">
+                <img src="https://placehold.co/400x600/071B2B/EEEEEE?text=Pelicula+3" class="card-img-top" alt="Póster Película 3">
+                <div class="card-body text-center d-flex flex-column p-2 p-md-3">
+                  <h3 class="card-title h5">PELÍCULA 3</h3>
+                  <p class="card-text small">Terror / Suspenso</p>
+                  <a href="pelicula-3.html" class="btn rounded-pill custom-btn mt-auto">Ver Horarios</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tarjeta de Película 4 -->
+            <div class="col-6 col-lg-3">
+              <div class="card h-100 shadow-sm custom-card">
+                <img src="https://placehold.co/400x600/167D8D/EEEEEE?text=Pelicula+4" class="card-img-top" alt="Póster Película 4">
+                <div class="card-body text-center d-flex flex-column p-2 p-md-3">
+                  <h3 class="card-title h5">PELÍCULA 4</h3>
+                  <p class="card-text small">Comedia / Aventura</p>
+                  <a href="pelicula-4.html" class="btn rounded-pill custom-btn mt-auto">Ver Horarios</a>
+                </div>
+              </div>
+            </div>
+
           </div>
         </div>
-
-        <!-- Tarjeta de Película 2 -->
-        <div class="col-md-4">
-          <div class="card h-100 shadow-sm custom-card">
-            <img src="https://placehold.co/400x600/167D8D/EEEEEE?text=Pelicula+2" class="card-img-top" alt="Póster Película 2">
-            <div class="card-body text-center">
-              <h3 class="card-title h5">PELÍCULA 2</h3>
-              <p class="card-text">Drama / Romance</p>
-              <a href="pelicula-2.html" class="btn px-4 rounded-pill custom-btn">Ver Horarios</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Tarjeta de Película 3 -->
-        <div class="col-md-4">
-          <div class="card h-100 shadow-sm custom-card">
-            <img src="https://placehold.co/400x600/071B2B/EEEEEE?text=Pelicula+3" class="card-img-top" alt="Póster Película 3">
-            <div class="card-body text-center">
-              <h3 class="card-title h5">PELÍCULA 3</h3>
-              <p class="card-text">Terror / Suspenso</p>
-              <a href="pelicula-3.html" class="btn px-4 rounded-pill custom-btn">Ver Horarios</a>
-            </div>
-          </div>
-        </div>
-
       </div>
     </section>
 
