@@ -1,7 +1,5 @@
 /* ==========================================================================
    1. RESETEO GENERAL Y ESTILOS BASE (MOBILE-FIRST)
-   Todo el código escrito fuera de la @media query se aplica por defecto
-   a dispositivos móviles y se hereda en pantallas más grandes.
    ========================================================================== */
 
 * {
@@ -11,34 +9,30 @@
 }
 
 body {
-    background-color: #071B2B; /* Fondo azul oscuro principal */
-    color: #EEEEEE;            /* Texto claro heredado por defecto */
+    background-color: #071B2B;
+    color: #EEEEEE;
     font-family: 'Quicksand', sans-serif;
 }
 
-/* Tipografía de títulos aplicada a encabezados y marca */
 h1, h2, h3, h4, h5, h6, .navbar-brand {
     font-family: 'Bebas Neue', sans-serif;
     color: #EEEEEE;
 }
 
-/* Barra de navegación y pie de página */
 .bg-nav-custom {
     background-color: #071B2B !important;
     border-bottom: 1px solid #167D8D;
 }
 
-/* Tamaño compacto del logo en celulares */
 .navbar-brand {
     font-size: 1.3rem;
 }
 
 
 /* ==========================================================================
-   2. SECCIONES HERO (APLICAN EN CELULAR Y COMPUTADORA)
+   2. SECCIONES HERO (CELULAR Y COMPUTADORA)
    ========================================================================== */
 
-/* Hero base con imagen de fondo y degradado oscuro */
 .bg-hero-custom {
     background-color: #167D8D;
     background-image: linear-gradient(rgba(7, 27, 43, 0.70), rgba(7, 27, 43, 0.85)), url('../img/banner-index.jpeg');
@@ -52,13 +46,11 @@ h1, h2, h3, h4, h5, h6, .navbar-brand {
     font-size: 2.2rem;
 }
 
-/* Hero con fondo sólido (Fichas de películas y Contacto) */
 .bg-hero-solid {
     background-color: #167D8D;
     min-height: 35vh;
 }
 
-/* Banners individuales para cada sección */
 .hero-index {
     background-image: linear-gradient(rgba(7, 27, 43, 0.70), rgba(7, 27, 43, 0.85)), url('../img/banner-index.jpeg');
 }
@@ -85,11 +77,10 @@ h1, h2, h3, h4, h5, h6, .navbar-brand {
    ========================================================================== */
 
 .custom-card {
-    background-color: #B9E4E8; /* Celeste claro de la paleta */
+    background-color: #B9E4E8;
     border: none;
 }
 
-/* Respeta la proporción vertical 2:3 de los pósteres (400x600) sin recortarlos */
 .custom-card .card-img-top {
     width: 100%;
     height: auto;
@@ -100,7 +91,7 @@ h1, h2, h3, h4, h5, h6, .navbar-brand {
 
 .custom-card h3,
 .custom-card p {
-    color: #071B2B; /* Contraste oscuro dentro de tarjetas claras */
+    color: #071B2B;
 }
 
 .custom-btn {
@@ -151,7 +142,6 @@ h1, h2, h3, h4, h5, h6, .navbar-brand {
     z-index: 2;
 }
 
-/* Propiedades compartidas para el fondo de todas las tarjetas de acceso rápido */
 .card-galeria,
 .card-cartelera,
 .card-contacto,
@@ -160,6 +150,169 @@ h1, h2, h3, h4, h5, h6, .navbar-brand {
     background-position: center;
 }
 
-/* Imágenes individuales con degradado superpuesto para asegurar legibilidad */
 .card-galeria {
-    background-image: linear-gradient(to top, rgba(22, 125, 141, 0
+    background-image: linear-gradient(to top, rgba(22, 125, 141, 0.8), rgba(7, 27, 43, 0.5)), url('../img/card-galeria.jpeg');
+}
+
+.card-cartelera {
+    background-image: linear-gradient(to top, rgba(22, 125, 141, 0.8), rgba(7, 27, 43, 0.5)), url('../img/card-cartelera.jpeg');
+}
+
+.card-contacto {
+    background-image: linear-gradient(to top, rgba(22, 125, 141, 0.8), rgba(7, 27, 43, 0.5)), url('../img/card-contacto.jpeg');
+}
+
+.card-quiz {
+    background-image: linear-gradient(to top, rgba(22, 125, 141, 0.8), rgba(7, 27, 43, 0.5)), url('../img/card-quiz.jpeg');
+}
+
+
+/* ==========================================================================
+   5. GALERÍA Y VISOR MODAL
+   ========================================================================== */
+
+.foto-galeria {
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.foto-galeria:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 20px rgba(22, 125, 141, 0.4);
+}
+
+.modal-personalizado {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(7, 27, 43, 0.92);
+    z-index: 1050;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.modal-personalizado.activo {
+    display: flex;
+}
+
+.contenido-modal {
+    max-width: 800px;
+    width: 90%;
+}
+
+.contenido-modal img {
+    max-height: 70vh;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+}
+
+.btn-cerrar-modal {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background: none;
+    border: none;
+    color: #EEEEEE;
+    font-size: 2rem;
+    cursor: pointer;
+    line-height: 1;
+    transition: color 0.2s ease;
+}
+
+.btn-cerrar-modal:hover {
+    color: #B9E4E8;
+}
+
+
+/* ==========================================================================
+   6. UTILIDADES DE CARTELERA, PELÍCULAS Y TEXTOS
+   ========================================================================== */
+
+.titulo-oscuro,
+.texto-oscuro {
+    color: #071B2B;
+}
+
+.img-cartelera-card {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.estrellas-claras {
+    color: #B9E4E8;
+}
+
+
+/* ==========================================================================
+   7. JUEGO INTERACTIVO (QUIZ CINEMA BA)
+   ========================================================================== */
+
+.btn-opcion {
+    background-color: #EEEEEE;
+    color: #071B2B;
+    border: 2px solid #167D8D;
+    font-family: 'Quicksand', sans-serif;
+    font-weight: 700;
+    padding: 12px 20px;
+    border-radius: 50px;
+    transition: all 0.2s ease;
+}
+
+.btn-opcion:hover:not(:disabled) {
+    background-color: #167D8D;
+    color: #EEEEEE;
+}
+
+.opcion-correcta {
+    background-color: #198754 !important;
+    color: #FFFFFF !important;
+    border-color: #198754 !important;
+}
+
+.opcion-incorrecta {
+    background-color: #DC3545 !important;
+    color: #FFFFFF !important;
+    border-color: #DC3545 !important;
+}
+
+
+/* ==========================================================================
+   8. MEDIA QUERIES - BREAKPOINT DESKTOP (A partir de 992px)
+   ========================================================================== */
+
+@media (min-width: 992px) {
+
+    .navbar-brand {
+        font-size: 1.75rem;
+    }
+
+    .bg-hero-custom {
+        min-height: 60vh;
+    }
+
+    .bg-hero-custom h1 {
+        font-size: 3.5rem;
+    }
+
+    .bg-hero-solid {
+        min-height: 45vh;
+    }
+
+    .nav-card {
+        min-height: 250px;
+    }
+
+    .nav-card h3 {
+        font-size: 2rem;
+    }
+
+    .btn-cerrar-modal {
+        top: 20px;
+        right: 30px;
+        font-size: 2.5rem;
+    }
+}
