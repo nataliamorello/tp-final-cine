@@ -40,9 +40,10 @@
             <li class="nav-item dropdown">
               <a class="nav-link dropdown-toggle" href="#" id="carteleraDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Cartelera</a>
               <ul class="dropdown-menu" aria-labelledby="carteleraDropdown">
-                <li><a class="dropdown-item" href="pelicula-1.html">Película 1</a></li>
-                <li><a class="dropdown-item" href="pelicula-2.html">Película 2</a></li>
-                <li><a class="dropdown-item" href="pelicula-3.html">Película 3</a></li>
+                <li><a class="dropdown-item" href="pelicula-1.html">Avengers: Doomsday</a></li>
+                <li><a class="dropdown-item" href="pelicula-2.html">You Can See Everything</a></li>
+                <li><a class="dropdown-item" href="pelicula-3.html">I Am Rocky</a></li>
+                <li><a class="dropdown-item" href="pelicula-4.html">Dune 3</a></li>
                 <li><hr class="dropdown-divider"></li>
                 <li><a class="dropdown-item" href="cartelera.html">Ver toda la cartelera</a></li>
               </ul>
@@ -62,7 +63,7 @@
   <main>
 
     <!-- Sección Destacada (Hero) -->
-    <section class="bg-hero-custom text-white text-center text-lg-end py-5 d-flex align-items-center">
+    <section class="bg-hero-custom hero-juego text-white text-center text-lg-end py-5 d-flex align-items-center">
       <div class="container">
         <div class="row">
           <div class="col-lg-6 ms-auto">
@@ -102,23 +103,11 @@
               <span id="texto-puntaje" class="fw-bold texto-oscuro">0 pts</span>
             </div>
 
-            <!-- Enunciado de la pregunta arriba ocupando todo el ancho -->
+            <!-- Enunciado de la pregunta -->
             <h2 id="texto-pregunta" class="h3 text-center mb-4 titulo-oscuro"></h2>
 
-            <!-- Fila principal: Opciones a la izquierda (lg) e Imagen a la derecha (lg) -->
-            <div class="row g-4 align-items-center mb-4">
-              
-              <!-- Columna de Opciones (abajo en móvil, izquierda en desktop) -->
-              <div class="col-12 col-lg-7 order-2 order-lg-1">
-                <div id="contenedor-opciones" class="row g-3"></div>
-              </div>
-
-              <!-- Columna de Imagen (arriba en móvil, derecha en desktop) -->
-              <div class="col-12 col-lg-5 order-1 order-lg-2 text-center">
-                <img id="img-pregunta" src="" alt="Imagen de la pregunta" class="img-fluid rounded img-quiz shadow-sm">
-              </div>
-
-            </div>
+            <!-- Contenedor de opciones (grilla 2x2 generada por JavaScript) -->
+            <div id="contenedor-opciones" class="row g-3 mb-4"></div>
 
             <!-- Mensaje de feedback y botón Siguiente -->
             <div class="text-center">

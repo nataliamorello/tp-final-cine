@@ -23,6 +23,8 @@
 </head>
 <body>
 
+
+
   <!-- ENCABEZADO Y MENÚ -->
   <header>
     <nav class="navbar navbar-expand-lg navbar-dark bg-nav-custom">
@@ -40,10 +42,10 @@
             <li class="nav-item dropdown">
               <a class="nav-link dropdown-toggle" href="#" id="carteleraDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Cartelera</a>
               <ul class="dropdown-menu" aria-labelledby="carteleraDropdown">
-                <li><a class="dropdown-item" href="pelicula-1.html">Película 1</a></li>
-                <li><a class="dropdown-item" href="pelicula-2.html">Película 2</a></li>
-                <li><a class="dropdown-item" href="pelicula-3.html">Película 3</a></li>
-                <li><a class="dropdown-item" href="pelicula-4.html">Película 4</a></li>
+                <li><a class="dropdown-item" href="pelicula-1.html">Avengers: Doomsday</a></li>
+                <li><a class="dropdown-item" href="pelicula-2.html">You Can See Everything</a></li>
+                <li><a class="dropdown-item" href="pelicula-3.html">I Am Rocky</a></li>
+                <li><a class="dropdown-item" href="pelicula-4.html">Dune 3</a></li>
                 <li><hr class="dropdown-divider"></li>
                 <li><a class="dropdown-item" href="cartelera.html">Ver toda la cartelera</a></li>
               </ul>
@@ -59,26 +61,33 @@
     </nav>
   </header>
 
+
+
+
   <!-- CONTENIDO PRINCIPAL -->
   <main>
 
     <!-- Sección Destacada (Hero interno alineado a la derecha en desktop) -->
-    <section class="bg-hero-custom text-white text-center text-lg-end py-5 d-flex align-items-center">
+    <section class="bg-hero-custom hero-estrenos text-white text-center text-lg-end py-5 d-flex align-items-center">
       <div class="container">
         <div class="row">
           <div class="col-lg-6 ms-auto">
             <h1 class="display-4">PRÓXIMOS ESTRENOS</h1>
-            <p class="lead mt-3">Novedades actualizadas en tiempo real desde nuestra API</p>
+            <p class="lead mt-3">Novedades actualizadas en tiempo real sobre pelis y series!</p>
           </div>
         </div>
       </div>
     </section>
 
+
+
     <!-- Sección de Tarjetas Dinámicas -->
     <section class="container py-5">
-      <h2 class="text-center mb-4">CATÁLOGO DESTACADO</h2>
+      <h2 class="text-center mb-5">CATÁLOGO DESTACADO</h2>
 
-      <!-- 1. Indicador de carga (se oculta automáticamente cuando llegan los datos) -->
+
+
+      <!-- 1. Indicador de carga -->
       <div id="estado-carga" class="text-center py-5">
         <div class="spinner-border text-info" role="status">
           <span class="visually-hidden">Cargando...</span>
@@ -86,14 +95,23 @@
         <p class="mt-3">Cargando estrenos...</p>
       </div>
 
+
+
       <!-- 2. Cartel de error (oculto por defecto con d-none, aparece si falla la API) -->
       <div id="mensaje-error" class="alert alert-danger text-center fw-bold d-none" role="alert"></div>
 
-      <!-- 3. Contenedor vacío que JavaScript completará con las tarjetas -->
-      <div id="contenedor-estrenos" class="row g-4"></div>
+      <!-- 3. Bloque centrado (row justify-content-center) con espaciado parejo (g-4) -->
+      <div class="row justify-content-center">
+        <div class="col-12 col-lg-10">
+          <div id="contenedor-estrenos" class="row g-4 justify-content-center"></div>
+        </div>
+      </div>
     </section>
 
+
   </main>
+
+
 
   <!-- FOOTER -->
   <footer class="bg-nav-custom text-white text-center py-4 mt-5">
@@ -105,6 +123,10 @@
       </div>
     </div>
   </footer>
+
+
+
+
 
   <!-- Bootstrap JS -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>

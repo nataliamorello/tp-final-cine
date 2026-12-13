@@ -1,5 +1,5 @@
 /* ==========================================================================
-   1. RESETEO GENERAL Y ESTILOS BASE (DISEÑO MOBILE FIRST - CELULARES)
+   1. RESETEO GENERAL Y ESTILOS BASE 
    Todo el código escrito fuera de la @media query se aplica por defecto
    a los dispositivos más pequeños (teléfonos móviles).
    ========================================================================== */
@@ -52,10 +52,15 @@ h1, h2, h3, h4, h5, h6, .navbar-brand {
     font-size: 2.2rem;
 }
 
-/* Hero con fondo sólido (Páginas de detalle de películas) */
+/* Hero con fondo sólido (Páginas internas de películas y de contacto) */
 .bg-hero-solid {
     background-color: #167D8D;
     min-height: 35vh;
+}
+
+/* Banner exclusivo para la portada (index.html) */
+.hero-index {
+    background-image: linear-gradient(rgba(7, 27, 43, 0.70), rgba(7, 27, 43, 0.85)), url('../img/banner-index.jpeg');
 }
 
 
@@ -66,6 +71,15 @@ h1, h2, h3, h4, h5, h6, .navbar-brand {
 .custom-card {
     background-color: #B9E4E8; /* Celeste claro de la paleta */
     border: none;
+}
+
+/* Respeta la proporción vertical 2:3 de los pósteres (400x600) sin recortarlos */
+.custom-card .card-img-top {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    object-position: center;
 }
 
 .custom-card h3,
@@ -121,13 +135,31 @@ h1, h2, h3, h4, h5, h6, .navbar-brand {
     z-index: 2;
 }
 
-/* Imagen de fondo con degradado superpuesto */
-.card-1 {
-    background-image: linear-gradient(to top, rgba(22, 125, 141, 0.8), rgba(7, 27, 43, 0.5)), url('https://placehold.co/800x600/071B2B/EEEEEE?text=Foto+Galeria');
+/* Propiedades compartidas para el fondo de todas las tarjetas de acceso rápido */
+.card-galeria,
+.card-cartelera,
+.card-contacto,
+.card-quiz {
     background-size: cover;
     background-position: center;
 }
 
+/* Imágenes individuales con degradado superpuesto para asegurar legibilidad */
+.card-galeria {
+    background-image: linear-gradient(to top, rgba(22, 125, 141, 0.8), rgba(7, 27, 43, 0.5)), url('../img/card-galeria.jpeg');
+}
+
+.card-cartelera {
+    background-image: linear-gradient(to top, rgba(22, 125, 141, 0.8), rgba(7, 27, 43, 0.5)), url('../img/card-cartelera.jpeg');
+}
+
+.card-contacto {
+    background-image: linear-gradient(to top, rgba(22, 125, 141, 0.8), rgba(7, 27, 43, 0.5)), url('../img/card-contacto.jpeg');
+}
+
+.card-quiz {
+    background-image: linear-gradient(to top, rgba(22, 125, 141, 0.8), rgba(7, 27, 43, 0.5)), url('../img/card-quiz.jpeg');
+}
 
 /* ==========================================================================
    5. ESTILOS DE LA GALERÍA Y VISOR MODAL (VISTA CELULAR)
@@ -253,11 +285,12 @@ h1, h2, h3, h4, h5, h6, .navbar-brand {
 
 
 /* ==========================================================================
-   8. MEDIA QUERIES - BREAKPOINT PARA NOTEBOOKS (A partir de 992px)
-   Unificado en un solo bloque al final para sobrescribir las reglas móviles.
+   8. MEDIA QUERIES - BREAKPOINT  (A partir de 992px)
+
    ========================================================================== */
 
 @media (min-width: 992px) {
+
 
     .navbar-brand {
         font-size: 1.75rem;
@@ -265,6 +298,23 @@ h1, h2, h3, h4, h5, h6, .navbar-brand {
 
     .bg-hero-custom {
         min-height: 60vh;
+    }
+
+    /* Banners individuales para cada sección */
+    .hero-cartelera {
+    background-image: linear-gradient(rgba(7, 27, 43, 0.70), rgba(7, 27, 43, 0.85)), url('../img/banner-cartelera.jpeg');
+    }
+
+    .hero-estrenos {
+    background-image: linear-gradient(rgba(7, 27, 43, 0.70), rgba(7, 27, 43, 0.85)), url('../img/banner-estrenos.jpeg');
+    }
+
+    .hero-galeria {
+    background-image: linear-gradient(rgba(7, 27, 43, 0.70), rgba(7, 27, 43, 0.85)), url('../img/banner-galeria.jpeg');
+    }
+
+    .hero-juego {
+    background-image: linear-gradient(rgba(7, 27, 43, 0.70), rgba(7, 27, 43, 0.85)), url('../img/banner-quiz.jpeg');
     }
 
     .bg-hero-custom h1 {

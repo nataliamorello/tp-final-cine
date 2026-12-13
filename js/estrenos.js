@@ -6,7 +6,7 @@
 
 // Parámetros configurables
 const URL_API = 'https://api.tvmaze.com/shows';
-const CANTIDAD_ESTRENOS = 6; // Podés cambiar este número (ej: 6, 9 o 12)
+const CANTIDAD_ESTRENOS = 8; // Para que hayan 4 por fila
 
 // 1. Capturamos los elementos del DOM
 const contenedorEstrenos = document.getElementById('contenedor-estrenos');
@@ -59,7 +59,7 @@ function mostrarTarjetas(estrenos) {
 
     // Creamos la columna de Bootstrap y le inyectamos la tarjeta
     const columna = document.createElement('div');
-    columna.classList.add('col-sm-6', 'col-md-4');
+   columna.classList.add('col-6', 'col-lg-3');
 
     columna.innerHTML = `
       <div class="card h-100 shadow-sm custom-card">
